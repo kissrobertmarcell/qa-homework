@@ -87,8 +87,8 @@ Expected endpoint behavior:
 
 ```
 tests/
-  login.spec.ts          Login UI test spec
   pages/
+    login.spec.ts          Login UI test spec
     login-page.ts         Login Page Object Model
   api/
     tasks.spec.ts          Task API test spec
